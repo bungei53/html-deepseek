@@ -1,0 +1,41 @@
+
+h1 {color: #776060;
+    font-size: 30px;
+    background-color: #22c622;
+}
+p {color: #0404ef;
+    background-blend-mode: luminosity;
+}
+
+h2 {
+    color: #281aed;
+    font-size: 30px;
+    text-align: center;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+h3 {
+        color: #eded1a;
+    }
+
+h4 { color: #22c622}
+
+h5 {
+        color: #3e0808;
+    }
+
+h6 {
+        color: #686823;
+    }
+
+table{
+    width: 70%;
+    border-collapse: collapse;
+    margin: auto;
+    margin-right: auto;
+    font-family: "Arial Narrow";
+}
+th,td{
+    border: 2px solid red;
+    padding: 10px;
+}
